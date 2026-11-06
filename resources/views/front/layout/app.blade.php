@@ -223,8 +223,7 @@
                     </div>
                 </div>
                 <div class="copyright">
-                    <p class="sj-copyrights">©{{ date('Y') }}, <a href="#">
-                            {{ $general->copy_right_name }}</a>. All Rights Reserved</p>
+                    <p class="sj-copyrights">© 2026, Journal of Nobel Medical College. Articles published by JONMC are open-access articles distributed under the terms and conditions of the Creative Commons Attribution 4.0 International License (CC BY 4.0). Designed and Developed by Need Technosoft.</p>
                 </div>
 
             </div>
