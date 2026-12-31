@@ -163,8 +163,8 @@ header .navbar #dropdown:hover #navbarDropdown {
 .banner .books .row .banner-inner .published-date {
   margin: 0 0 10px 0;
   color: #636C77;
-  font-size: 16px;
-  font-weight: 500;
+  font-size: 18px;
+  font-weight: 700;
 }
 .banner .books .row .banner-inner .description {
   margin: 0;
@@ -197,7 +197,7 @@ header .navbar #dropdown:hover #navbarDropdown {
   }
   .banner .books .row .banner-inner .published-date {
     margin: 0 0 8px 0;
-    font-size: 14px;
+    font-size: 16px;
   }
   .banner .books .row .banner-inner .description {
     margin: 0;
