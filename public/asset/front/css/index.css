@@ -160,6 +160,12 @@ header .navbar #dropdown:hover #navbarDropdown {
   line-height: 42px;
   font-weight: 400;
 }
+.banner .books .row .banner-inner .published-date {
+  margin: 0 0 10px 0;
+  color: #636C77;
+  font-size: 16px;
+  font-weight: 500;
+}
 .banner .books .row .banner-inner .description {
   margin: 0;
   color: #636C77;
@@ -188,6 +194,10 @@ header .navbar #dropdown:hover #navbarDropdown {
     margin: 0 0 10px 0px;
     line-height: 25px;
     font-weight: 500;
+  }
+  .banner .books .row .banner-inner .published-date {
+    margin: 0 0 8px 0;
+    font-size: 14px;
   }
   .banner .books .row .banner-inner .description {
     margin: 0;

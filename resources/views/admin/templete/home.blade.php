@@ -22,6 +22,11 @@
                         <h1 style="color: var(--text)">
                             {{ $book->title }} {{ $book->volume }}
                         </h1>
+                        @if ($book->published_date)
+                            <div class="published-date">
+                                Published: {{ $book->published_date }}
+                            </div>
+                        @endif
                         <div class="description">
                             {{ $book->s_description }}
                         </div>
